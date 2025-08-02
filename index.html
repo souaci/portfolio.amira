@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amira Souaci - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      color: #333;
+      margin-bottom: 20px;
+      border-left: 6px solid #2575fc;
+      padding-left: 15px;
+    }
+
+    .skills ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills li {
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 30px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-6px);
+    }
+
+    .project img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .project-content {
+      padding: 20px;
+    }
+
+    .project h3 {
+      margin-top: 0;
+    }
+
+    .project p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #2575fc;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .project a:hover {
+      background: #1a5edb;
+    }
+
+    .contact a {
+      color: #2575fc;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      .project img { height: 150px; }
+    }
+    .cv{
+      background-color: #1a5edb;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin: 20px auto;
+      max-width:300px;
+      border-radius: 5%;
+      box-shadow:0 2px 4px rgb(red, green, blue);
+      transition: background-color 0.3s ease;
+
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Amira Souaci</h1>
+    <p>UI/UX Designer & Front-End Developer</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      Creative and detail-oriented designer and developer skilled in crafting modern, user-friendly interfaces using Figma, Adobe XD, HTML, CSS, and JavaScript.
+    </p>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Figma</li>
+      <li>Adobe XD</li>
+      <li>Illustrator</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+
+  <section class="projects">
+    <h2>HTML/CSS/JS Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <div class="project-content">
+          <h3>AGENCE DE voyage <br>(vol/hotel/agence)</h3>
+          <p> using HTML/CSS/JS.</p>
+          <a href="amira/agence de voyage/home.html">View Project</a>
+        </div>
+      </div>
+      <div class="project">
+        <div class="project-content">
+          <h3> AGENCE DE voyage <br>EL-MARINIA</h3>
+          <p>using HTML/CSS/JS.</p>
+          <a href="amira/m01/home.html">View Project</a>
+        </div>
+      </div>
+      <div class="project">
+        <div class="project-content">
+          <h3>BOOK HUB </h3>
+          <p> using HTML/CSS/JS.</p>
+          <a href="amira/sit book hub/index.html">View Project</a>
+        </div>
+      </div>
+      
+  </section>
+
+  <section class="projects">
+    <h2>Design Work (XD, Figma, Illustrator)</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <img src="amira/mon projet xd/appel/Plan de travail – 1.png" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="amira/mon projet xd/appel/Plan de travail – 1.png" download>Download File</a>
+        </div>
+      </div>
+
+
+      <div class="project">
+        <img src="amira/WhatsApp .jpg" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="aamira/تطبيق صحي/index.html" download>Download File</a>
+        </div>
+      </div>
+
+
+      <div class="project">
+        <img src="amira/mon projet xd/application mobil/iPhone 14 Pro Max – 2.png" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="amira/mon projet xd/application mobil/iPhone 14 Pro Max – 2.png"  download>Download File</a>
+        </div>
+      </div>
+      <div class="project">
+        <img src="amira/mon projet xd/desin01/Plan de travail – 1.png" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="amira/mon projet xd/desin01/Plan de travail – 1.png" download>Download File</a>
+        </div>
+      </div>
+      <div class="project">
+        <img src="amira/mon projet xd/hello friend/Plan de travail – 1.png" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="amira/mon projet xd/hello friend/Plan de travail – 1.png" download>Download File</a>
+        </div>
+      </div>
+      <div class="project">
+        <img src="amira/mon projet xd/immer/Plan de travail – 1.png" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="amira/mon projet xd/immer/Plan de travail – 1.png" download>Download File</a>
+        </div>
+      </div>
+      <div class="project">
+        <img src="amira/mon projet xd/plan de traval/Web 1920 – 1.png" alt="Design Work">
+        <div class="project-content">
+          <h3>Design Title</h3>
+          <p>Mockup or UI designed with Figma, Adobe XD or Illustrator.</p>
+          <a href="amira/mon projet xd/plan de traval/Web 1920 – 1.png" download>Download File</a>
+        </div>
+      </div>
+    </div>
+ 
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:souaciamira9@gmail.com">souaciamira9@gmail.com</a></p>
+    <p>Phone: 0697281838</p>
+  </section>
+  <div class="cv">
+  <a href="amira/CV_Amira_ATS.pdf">View my cv </a></div>
+  <footer>
+    <p>© 2025 Amira Souaci</p>
+  </footer>
+</body>
+</html>
